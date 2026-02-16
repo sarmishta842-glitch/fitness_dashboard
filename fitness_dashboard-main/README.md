@@ -10,7 +10,7 @@ This project is a React dashboard built with Vite, TypeScript, and Tailwind CSS.
 ## Install Dependencies
 
 ```bash
-npm install
+npm install --legacy-peer-deps
 ```
 
 ## Run in Development
@@ -19,7 +19,7 @@ npm install
 npm run dev
 ```
 
-After starting, open the local URL shown in the terminal (usually `http://localhost:5173`).
+After starting, open the local URL shown in the terminal (usually `http://localhost:3000`).
 
 ## Build for Production
 
